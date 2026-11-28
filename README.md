@@ -22,20 +22,10 @@ The application also provides algorithm comparisons, maze generation, performanc
 ## Website Pages
 
 ### 1. Home Page
-- Introduction to the Path-Finding Visualizer.
-- Overview of the project.
-- Introduction to pathfinding concepts.
-- Overview of supported algorithms.
-- Navigation to the visualizer.
+
 
 ### 2. Pathfinding Visualizer
-- Interactive grid environment.
-- Starting and destination node selection.
-- Obstacle creation and removal.
-- Algorithm selection and execution.
-- Step-by-step exploration visualization.
-- Animation speed control.
-- Final path visualization.
+
 
 ### 3. Algorithms Explorer
 Provides information about the supported algorithms:
@@ -50,36 +40,16 @@ Provides information about the supported algorithms:
 Each algorithm includes its working principle, data structures, time complexity, space complexity, advantages, limitations, and shortest-path guarantee.
 
 ### 4. Algorithm Comparison
-- Compare multiple algorithms.
-- Analyze the number of visited nodes.
-- Compare execution time.
-- Compare discovered path lengths.
-- Examine shortest-path guarantees.
-- Display comparison tables and performance charts.
+-
+
 
 ### 5. Maze Generator
-- Random obstacle generation.
-- Recursive Division maze generation.
-- Randomized Prim's Algorithm.
-- Different maze configurations.
-- Test algorithms on generated mazes.
+
 
 ### 6. Learning Center
-- Introduction to graph theory.
-- Understanding nodes and edges.
-- Graph traversal concepts.
-- Shortest-path algorithms.
-- Step-by-step algorithm explanations.
-- Time and space complexity.
-- Practical applications of pathfinding.
+
 
 ### 7. About Project
-- Project background.
-- Development objectives.
-- Technologies used.
-- Project features.
-- Developer information.
-- Source code repository.
 
 ## Algorithms Implemented
 
