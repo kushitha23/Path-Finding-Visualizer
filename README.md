@@ -40,7 +40,6 @@ Provides information about the supported algorithms:
 Each algorithm includes its working principle, data structures, time complexity, space complexity, advantages, limitations, and shortest-path guarantee.
 
 ### 4. Algorithm Comparison
--
 
 
 ### 5. Maze Generator
@@ -125,9 +124,7 @@ Path-Finding-Visualizer/
 
 ### Step 1: Clone the Repository
 
-```bash
-git clone YOUR_REPOSITORY_URL
-```
+
 
 ### Step 2: Navigate to the Project
 
