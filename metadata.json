@@ -1,0 +1,6 @@
+{
+  "name": "PathLab — Interactive Pathfinding & Graph Algorithm Visualizer",
+  "description": "Interactive 2D grid pathfinding visualizer for BFS, DFS, Dijkstra, A*, Greedy Best-First Search, and Bidirectional BFS with maze generation, step-by-step execution, and performance comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
